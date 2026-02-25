@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Атрибуты для кастомных стилей -->
+    <attr name="colorSurface" format="color|reference" />
+    <attr name="colorOnSurface" format="color|reference" />
+    <attr name="colorOnSurfaceVariant" format="color|reference" />
+    <attr name="colorPrimary" format="color|reference" />
+    <attr name="colorOnPrimary" format="color|reference" />
+    <attr name="colorPrimaryVariant" format="color|reference" />
+    <attr name="colorSecondary" format="color|reference" />
+    <attr name="colorOnSecondary" format="color|reference" />
+    <attr name="colorSecondaryVariant" format="color|reference" />
+    <attr name="hintTextColor" format="color|reference" />
+
+    <!-- Атрибуты для Material Components -->
+    <attr name="materialButtonStyle" format="reference" />
+
+    <!-- Атрибут для ripple эффекта -->
+    <attr name="selectableItemBackground" format="reference" />
+    <attr name="selectableItemBackgroundBorderless" format="reference" />
+</resources>

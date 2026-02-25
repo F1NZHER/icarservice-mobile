@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">iCarService</string>
+
+    <string name="ic_map">Карты</string>
+
+    <string name="ic_car">Мои авто</string>
+
+    <string name="ic_feedback">Чат</string>
+
+    <string name="ic_home">Главная</string>
+
+    <string name="ic_recommendations">Советы</string>
+    <string name="head_recommendations">Рекомендации по обслуживанию</string>
+
+</resources>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="260dp"
+    android:layout_height="180dp"
+    android:orientation="vertical"
+    android:padding="6dp"
+    android:layout_marginEnd="12dp">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardPromotion"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp">
+
+        <!-- Front side (краткая информация) -->
+        <LinearLayout
+            android:id="@+id/layoutFront"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:gravity="center"
+            android:visibility="visible">
+
+            <!-- Promotion Icon/Emoji -->
+            <TextView
+                android:id="@+id/tvPromotionEmoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔥"
+                android:textSize="24sp"
+                android:layout_marginBottom="6dp" />
+
+            <!-- Promotion Title -->
+            <TextView
+                android:id="@+id/tvPromotionTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Название акции"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="4dp"
+                android:maxLines="2"
+                android:ellipsize="end" />
+
+            <!-- Short Description -->
+            <TextView
+                android:id="@+id/tvPromotionShortDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Краткое описание"
+                android:textSize="11sp"
+                android:gravity="center"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Discount and Validity -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2"
+                android:gravity="center">
+
+                <!-- Discount -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvDiscountPercent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="-20%"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:paddingHorizontal="6dp"
+                        android:paddingVertical="3dp" />
+
+                </LinearLayout>
+
+                <!-- Validity -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvValidUntil"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="до 30 ноября"
+                        android:textSize="10sp"
+                        android:maxLines="1"
+                        android:ellipsize="end" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Tap hint -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Нажмите для подробностей"
+                android:textSize="9sp"
+                android:gravity="center"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <!-- Back side (подробная информация) -->
+        <LinearLayout
+            android:id="@+id/layoutBack"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:gravity="center"
+            android:visibility="gone">
+
+            <!-- Back side title -->
+            <TextView
+                android:id="@+id/tvPromotionTitleBack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Название акции"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Full Description -->
+            <TextView
+                android:id="@+id/tvPromotionFullDesc"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:text="Полное описание акции со всеми деталями и условиями"
+                android:textSize="11sp"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp" />
+
+            <!-- Conditions -->
+            <TextView
+                android:id="@+id/tvPromotionConditions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Условия акции"
+                android:textSize="10sp"
+                android:textStyle="italic"
+                android:gravity="center"
+                android:layout_marginTop="6dp" />
+
+            <!-- Back hint -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Нажмите чтобы вернуться"
+                android:textSize="9sp"
+                android:gravity="center"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

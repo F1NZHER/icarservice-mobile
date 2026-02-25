@@ -1,0 +1,13 @@
+<resources>
+    <!-- ViewPager2 margins -->
+    <dimen name="page_margin">8dp</dimen>
+    <dimen name="page_offset">16dp</dimen>
+    <dimen name="promotion_spacing">12dp</dimen>
+    <dimen name="history_item_padding">12dp</dimen>
+    <dimen name="car_photo_width">140dp</dimen>
+    <dimen name="car_photo_height">100dp</dimen>
+    <dimen name="button_size_small">36dp</dimen>
+    <dimen name="button_padding_small">8dp</dimen>
+    <dimen name="car_photo_size">100dp</dimen>
+    <dimen name="button_size">48dp</dimen>
+</resources>
